@@ -1,0 +1,513 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		DF559756FC395B8CDB07BD2E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FCB8953AE57039F8C975994A /* Assets.xcassets */; };
+		DB1993FEE112840CB3439FAA /* PitchCraftCore in Frameworks */ = {isa = PBXBuildFile; productRef = 59D6A094E1F1B5D5F41A98CB /* PitchCraftCore */; };
+		ED75B6BA944D239372D13679 /* PitchCraftCore in Frameworks */ = {isa = PBXBuildFile; productRef = 9CAC5192DE49D59E7DBF1F69 /* PitchCraftCore */; };
+		EF67B89BF7FBA66023025BD6 /* PitchCraftApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D082440582B3C20B700DCEC3 /* PitchCraftApp.swift */; };
+		D2D4A69A5CBAE07757A559B4 /* DesignTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6BD9784830870B33FA706D1 /* DesignTokens.swift */; };
+		E94E9369D809D3FE2C42AC21 /* AcousticComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC1A25B7C18560BD8D067734 /* AcousticComponents.swift */; };
+		2B6FDD90E3B7204A324B7EE2 /* AcousticSynthEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57B78513FD313B4717D8C8A4 /* AcousticSynthEngine.swift */; };
+		04CF6ACCF0C53A2A1F50F8AB /* MicrophonePitchInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4C51210E9F4DCFCE82697AF /* MicrophonePitchInput.swift */; };
+		2E0CDE55848147E98784E3C3 /* TouchRibbonInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE0AFFD30073A0503D5D5D0C /* TouchRibbonInput.swift */; };
+		170508CF42AE1B0B58003322 /* DemoReplayInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FB9AA06B185F3629B31B88D /* DemoReplayInput.swift */; };
+		682282D1EBC95A081A2F2B83 /* HardwarePitchInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B262B37D8908AE52FE6F8BA /* HardwarePitchInput.swift */; };
+		BD757D21A48A7B97D699E868 /* HapticResonanceEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D7E94C133BF91BF1BEF520C /* HapticResonanceEngine.swift */; };
+		7823610A44FC6FB0D090144A /* AcousticPuzzleScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = C70295C25EFC84D2725C91AE /* AcousticPuzzleScene.swift */; };
+		5575EC93D6B741F00132B868 /* PuzzleViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B957B88354FFC9DEC37C29F /* PuzzleViewModel.swift */; };
+		349A5B8417FA4F394833CD23 /* CitadelHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 618CF59F2B50925642CE2612 /* CitadelHubView.swift */; };
+		87B63412D51047283C4C0AA1 /* PuzzlePlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 318ACC936990DFE5C1BA473F /* PuzzlePlayView.swift */; };
+		C5A460EE183960F8E7457823 /* ChapterCompleteSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E64B54377904885FD5C83EE /* ChapterCompleteSheet.swift */; };
+		734544979E63F43D6F2A889A /* CalibrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6A3E9FD987AE63CB1D8322E /* CalibrationView.swift */; };
+		E24FD5B461C084F08D89BDFC /* AcousticSandboxView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAD0E09443D471C26543F01B /* AcousticSandboxView.swift */; };
+		5FC96D7FD2F9F5EAFE841718 /* HardwareLabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F57675C937747D8C7E44AD6 /* HardwareLabView.swift */; };
+		178E1EE9106E117BF7586E8B /* ProgressRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C74AD9EB2942E94120DEE38 /* ProgressRecord.swift */; };
+		F074EE0D1DD21ECA7CD45229 /* PitchCraftTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 960C2DE588D0EA2C31347993 /* PitchCraftTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1034C4F64D8AB8FA2FB76693 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3D4C91345015A4DD0A099400;
+			remoteInfo = PitchCraft;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		81918909E83595C8F4212CCC /* PitchCraft.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PitchCraft.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		858E33F033846B57054E0712 /* PitchCraftTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PitchCraftTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FCB8953AE57039F8C975994A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E712F8CCC9D8FDD0E5DFC4FA /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		D082440582B3C20B700DCEC3 /* PitchCraftApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PitchCraftApp.swift; sourceTree = "<group>"; };
+		C6BD9784830870B33FA706D1 /* DesignTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignTokens.swift; sourceTree = "<group>"; };
+		CC1A25B7C18560BD8D067734 /* AcousticComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AcousticComponents.swift; sourceTree = "<group>"; };
+		57B78513FD313B4717D8C8A4 /* AcousticSynthEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AcousticSynthEngine.swift; sourceTree = "<group>"; };
+		D4C51210E9F4DCFCE82697AF /* MicrophonePitchInput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MicrophonePitchInput.swift; sourceTree = "<group>"; };
+		BE0AFFD30073A0503D5D5D0C /* TouchRibbonInput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TouchRibbonInput.swift; sourceTree = "<group>"; };
+		0FB9AA06B185F3629B31B88D /* DemoReplayInput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoReplayInput.swift; sourceTree = "<group>"; };
+		8B262B37D8908AE52FE6F8BA /* HardwarePitchInput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HardwarePitchInput.swift; sourceTree = "<group>"; };
+		7D7E94C133BF91BF1BEF520C /* HapticResonanceEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticResonanceEngine.swift; sourceTree = "<group>"; };
+		C70295C25EFC84D2725C91AE /* AcousticPuzzleScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AcousticPuzzleScene.swift; sourceTree = "<group>"; };
+		2B957B88354FFC9DEC37C29F /* PuzzleViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PuzzleViewModel.swift; sourceTree = "<group>"; };
+		618CF59F2B50925642CE2612 /* CitadelHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CitadelHubView.swift; sourceTree = "<group>"; };
+		318ACC936990DFE5C1BA473F /* PuzzlePlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PuzzlePlayView.swift; sourceTree = "<group>"; };
+		6E64B54377904885FD5C83EE /* ChapterCompleteSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChapterCompleteSheet.swift; sourceTree = "<group>"; };
+		B6A3E9FD987AE63CB1D8322E /* CalibrationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalibrationView.swift; sourceTree = "<group>"; };
+		FAD0E09443D471C26543F01B /* AcousticSandboxView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AcousticSandboxView.swift; sourceTree = "<group>"; };
+		0F57675C937747D8C7E44AD6 /* HardwareLabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HardwareLabView.swift; sourceTree = "<group>"; };
+		5C74AD9EB2942E94120DEE38 /* ProgressRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressRecord.swift; sourceTree = "<group>"; };
+		960C2DE588D0EA2C31347993 /* PitchCraftTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PitchCraftTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6778DD046346DCCCC9E596A7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DB1993FEE112840CB3439FAA /* PitchCraftCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED2DA7A3D5573A78393CC020 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ED75B6BA944D239372D13679 /* PitchCraftCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		8D3FC6DB5D0827F168A73277 = {
+			isa = PBXGroup;
+			children = (
+				2626B39D37FFE0E273BCF344 /* PitchCraft */,
+				EBF8CDD0DBE5068C672298FB /* PitchCraftTests */,
+				1BADDC1D73C1A20F347483E1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		1BADDC1D73C1A20F347483E1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				81918909E83595C8F4212CCC /* PitchCraft.app */,
+				858E33F033846B57054E0712 /* PitchCraftTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7F0CDB74D0CA2F4098A962D3 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				D082440582B3C20B700DCEC3 /* PitchCraftApp.swift */,
+				E712F8CCC9D8FDD0E5DFC4FA /* Info.plist */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		19AFF2C4856584128EAB1983 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				C6BD9784830870B33FA706D1 /* DesignTokens.swift */,
+				CC1A25B7C18560BD8D067734 /* AcousticComponents.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		1B8E6EB921E25D6717094235 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				57B78513FD313B4717D8C8A4 /* AcousticSynthEngine.swift */,
+				D4C51210E9F4DCFCE82697AF /* MicrophonePitchInput.swift */,
+				BE0AFFD30073A0503D5D5D0C /* TouchRibbonInput.swift */,
+				0FB9AA06B185F3629B31B88D /* DemoReplayInput.swift */,
+				8B262B37D8908AE52FE6F8BA /* HardwarePitchInput.swift */,
+				7D7E94C133BF91BF1BEF520C /* HapticResonanceEngine.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		DC0E71A8227041A018580F91 /* GameScene */ = {
+			isa = PBXGroup;
+			children = (
+				C70295C25EFC84D2725C91AE /* AcousticPuzzleScene.swift */,
+				2B957B88354FFC9DEC37C29F /* PuzzleViewModel.swift */,
+			);
+			path = GameScene;
+			sourceTree = "<group>";
+		};
+		84AA86B42DAD826FD86FC5A8 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				618CF59F2B50925642CE2612 /* CitadelHubView.swift */,
+				318ACC936990DFE5C1BA473F /* PuzzlePlayView.swift */,
+				6E64B54377904885FD5C83EE /* ChapterCompleteSheet.swift */,
+				B6A3E9FD987AE63CB1D8322E /* CalibrationView.swift */,
+				FAD0E09443D471C26543F01B /* AcousticSandboxView.swift */,
+				0F57675C937747D8C7E44AD6 /* HardwareLabView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		BB53D8377973005A2969CBDE /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				5C74AD9EB2942E94120DEE38 /* ProgressRecord.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		2626B39D37FFE0E273BCF344 /* PitchCraft */ = {
+			isa = PBXGroup;
+			children = (
+				7F0CDB74D0CA2F4098A962D3 /* App */,
+				19AFF2C4856584128EAB1983 /* Design */,
+				1B8E6EB921E25D6717094235 /* Audio */,
+				DC0E71A8227041A018580F91 /* GameScene */,
+				84AA86B42DAD826FD86FC5A8 /* Views */,
+				BB53D8377973005A2969CBDE /* Persistence */,
+				FCB8953AE57039F8C975994A /* Assets.xcassets */,
+			);
+			path = PitchCraft;
+			sourceTree = "<group>";
+		};
+		EBF8CDD0DBE5068C672298FB /* PitchCraftTests */ = {
+			isa = PBXGroup;
+			children = (
+				960C2DE588D0EA2C31347993 /* PitchCraftTests.swift */,
+			);
+			path = PitchCraftTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3D4C91345015A4DD0A099400 /* PitchCraft */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BBFE79A791796F23E65A3A86 /* Build configuration list for PBXNativeTarget "PitchCraft" */;
+			buildPhases = (
+				99494C080E59D45263DB55A7 /* Sources */,
+				6778DD046346DCCCC9E596A7 /* Frameworks */,
+				A342AAEA3B8E071C11D96578 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PitchCraft;
+			packageProductDependencies = (
+				59D6A094E1F1B5D5F41A98CB /* PitchCraftCore */,
+			);
+			productName = PitchCraft;
+			productReference = 81918909E83595C8F4212CCC /* PitchCraft.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DFEE19449146DDDB4DD78AD1 /* PitchCraftTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 17B38E682BD72975D541E22C /* Build configuration list for PBXNativeTarget "PitchCraftTests" */;
+			buildPhases = (
+				889885923DD4EB5770CCACFE /* Sources */,
+				ED2DA7A3D5573A78393CC020 /* Frameworks */,
+				2CA709B35F332BA1FDD91FA8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				108001CBCB18D8390A4D43CE /* PBXTargetDependency */,
+			);
+			name = PitchCraftTests;
+			packageProductDependencies = (
+				9CAC5192DE49D59E7DBF1F69 /* PitchCraftCore */,
+			);
+			productName = PitchCraftTests;
+			productReference = 858E33F033846B57054E0712 /* PitchCraftTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+			};
+			buildConfigurationList = 5BF065D48D8C23D03623AA6A /* Build configuration list for PBXProject "PitchCraft" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8D3FC6DB5D0827F168A73277;
+			packageReferences = (
+				08F7F5D933715E6374B31C30 /* XCLocalSwiftPackageReference "PitchCraftCore" */,
+			);
+			productRefGroup = 1BADDC1D73C1A20F347483E1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3D4C91345015A4DD0A099400 /* PitchCraft */,
+				DFEE19449146DDDB4DD78AD1 /* PitchCraftTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A342AAEA3B8E071C11D96578 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF559756FC395B8CDB07BD2E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2CA709B35F332BA1FDD91FA8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		99494C080E59D45263DB55A7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EF67B89BF7FBA66023025BD6 /* PitchCraftApp.swift in Sources */,
+				D2D4A69A5CBAE07757A559B4 /* DesignTokens.swift in Sources */,
+				E94E9369D809D3FE2C42AC21 /* AcousticComponents.swift in Sources */,
+				2B6FDD90E3B7204A324B7EE2 /* AcousticSynthEngine.swift in Sources */,
+				04CF6ACCF0C53A2A1F50F8AB /* MicrophonePitchInput.swift in Sources */,
+				2E0CDE55848147E98784E3C3 /* TouchRibbonInput.swift in Sources */,
+				170508CF42AE1B0B58003322 /* DemoReplayInput.swift in Sources */,
+				682282D1EBC95A081A2F2B83 /* HardwarePitchInput.swift in Sources */,
+				BD757D21A48A7B97D699E868 /* HapticResonanceEngine.swift in Sources */,
+				7823610A44FC6FB0D090144A /* AcousticPuzzleScene.swift in Sources */,
+				5575EC93D6B741F00132B868 /* PuzzleViewModel.swift in Sources */,
+				349A5B8417FA4F394833CD23 /* CitadelHubView.swift in Sources */,
+				87B63412D51047283C4C0AA1 /* PuzzlePlayView.swift in Sources */,
+				C5A460EE183960F8E7457823 /* ChapterCompleteSheet.swift in Sources */,
+				734544979E63F43D6F2A889A /* CalibrationView.swift in Sources */,
+				E24FD5B461C084F08D89BDFC /* AcousticSandboxView.swift in Sources */,
+				5FC96D7FD2F9F5EAFE841718 /* HardwareLabView.swift in Sources */,
+				178E1EE9106E117BF7586E8B /* ProgressRecord.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		889885923DD4EB5770CCACFE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F074EE0D1DD21ECA7CD45229 /* PitchCraftTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		108001CBCB18D8390A4D43CE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3D4C91345015A4DD0A099400 /* PitchCraft */;
+			targetProxy = 1034C4F64D8AB8FA2FB76693 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		FA9139DD8B03E3F922556BF8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		FFE2104CCFAB79205AC64460 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		72FB3ED29B4639D83EC5DB14 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = PitchCraft/App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pitchcraft.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		191734982F22ABEBB64A1AE0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = PitchCraft/App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pitchcraft.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5AB3A6BF84C2901E813939E6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pitchcraft.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PitchCraft.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PitchCraft";
+			};
+			name = Debug;
+		};
+		54ECD3B736C66C8688F6C25B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.pitchcraft.app.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/PitchCraft.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/PitchCraft";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5BF065D48D8C23D03623AA6A /* Build configuration list for PBXProject "PitchCraft" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA9139DD8B03E3F922556BF8 /* Debug */,
+				FFE2104CCFAB79205AC64460 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BBFE79A791796F23E65A3A86 /* Build configuration list for PBXNativeTarget "PitchCraft" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				72FB3ED29B4639D83EC5DB14 /* Debug */,
+				191734982F22ABEBB64A1AE0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		17B38E682BD72975D541E22C /* Build configuration list for PBXNativeTarget "PitchCraftTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5AB3A6BF84C2901E813939E6 /* Debug */,
+				54ECD3B736C66C8688F6C25B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		08F7F5D933715E6374B31C30 /* XCLocalSwiftPackageReference "PitchCraftCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = PitchCraftCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		59D6A094E1F1B5D5F41A98CB /* PitchCraftCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 08F7F5D933715E6374B31C30 /* XCLocalSwiftPackageReference "PitchCraftCore" */;
+			productName = PitchCraftCore;
+		};
+		9CAC5192DE49D59E7DBF1F69 /* PitchCraftCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 08F7F5D933715E6374B31C30 /* XCLocalSwiftPackageReference "PitchCraftCore" */;
+			productName = PitchCraftCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}

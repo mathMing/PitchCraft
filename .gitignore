@@ -1,0 +1,24 @@
+# Swift Package Manager / Build artifacts
+.build/
+.swiftpm/
+PitchCraftCore/.build/
+PitchCraftCore/.swiftpm/
+
+# Xcode & Simulator outputs
+.derivedData/
+DerivedData/
+*.xcresult
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# User-specific Xcode state (keep project.pbxproj & shared schemes!)
+*.xcuserstate
+xcuserdata/
+*.xcworkspace/xcuserdata/
+project.xcworkspace/xcuserdata/
+
+# macOS & Editor clutter
+.DS_Store
+*.swp
+*~
